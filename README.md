@@ -1,6 +1,6 @@
 # Me chamo Guilherme Lima,
 
-Atuo como gerente de líderes de projetos, conduzindo iniciativas estratégicas e garantindo a entrega de resultados com eficiência, organização e visão de negócio.
+Atuo como líder de projetos, conduzindo iniciativas estratégicas e garantindo a entrega de resultados com eficiência, organização e visão de negócio.
 
 Tenho experiência na gestão de múltiplos projetos simultâneos, atuando desde o planejamento até a execução, sempre focado em performance, qualidade e geração de valor.
 
