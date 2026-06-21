@@ -6,12 +6,10 @@ Tenho experiência na gestão de múltiplos projetos simultâneos, atuando desde
 
 ## Sobre mim
 
-- 📊 Gerente de projetos com foco em liderança e entrega de resultados  
-- 🧠 Pós-graduado em Segurança da Informação  
-- 📚 Pós-graduando em Gestão de Projetos  
-- 🏅 Em preparação para certificação CAPM  
-- ⚙️ Experiência na gestão de diferentes tipos de projetos  
-- 🚀 Forte atuação em organização, estratégia e tomada de decisão  
+- Gerente de projetos com foco em liderança e entrega de resultados  
+- Pós-graduado em Segurança da Informação  
+- Pós-graduando em Gestão de Projetos  
+- Em preparação para certificação CAPM   
 
 ## Áreas de atuação
 
