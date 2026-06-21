@@ -23,7 +23,7 @@ Tenho experiência na gestão de múltiplos projetos simultâneos, atuando desde
 ## Portfólio
 
 🔗 Projeto de aluguel de vestidos:  
-https://revezzavestido.com.br/
+https://revezzavestidos.com.br/
 
 ## Sobre meu momento atual
 
